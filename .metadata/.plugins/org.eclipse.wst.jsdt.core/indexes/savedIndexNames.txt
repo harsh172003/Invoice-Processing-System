@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+D:\fullstackproject\invoice-processing-system\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+568102040.index
+2107970076.index
+2501520862.index
+601029500.index
+1426662824.index
+2208688819.index

@@ -1,0 +1,19 @@
+package com.invoiceprocessing.server.services;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.invoiceprocessing.server.dao.InvoiceDao;
+import com.invoiceprocessing.server.model.Invoice;
+@Service
+public class InvoiceServiceImpl implements InvoiceService{
+	@Autowired
+	public InvoiceDao invoicedao;
+
+	@Override
+	public Invoice addInvoice(Invoice invoice) {
+		invoicedao.save(invoice);
+		return invoice;
+	}
+
+}
